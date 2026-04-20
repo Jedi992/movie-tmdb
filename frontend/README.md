@@ -19,18 +19,17 @@
 ## ⚙️ Установка
 
 ```bash
-git clone https://github.com/yourname/movieapp.git
-cd movieapp/frontend
+cd frontend
+git clone https://github.com/Jedi992/movie-tmdb.git
 pnpm i
 pnpm build
-cd ../backend
-pnpm start
+pnpm preview
 ```
 🖥️ Использование
 
 После запуска проект будет доступен по адресу:
 ```
-http://localhost:5000
+http://localhost:4173
 ```
 На данный момент доступен интерфейс для поиска фильмов и просмотра информации о них. Бэкенд находится в разработке.
 
@@ -38,7 +37,7 @@ http://localhost:5000
 
 Создайте файл .env в корне frontend проекта и добавьте в него ваш TMDB API ключ:
 ```
-VITE_TMDB_KEY=your_tmdb_api_key
+VITE_TMDB_KEY=Bearer your_tmdb_api_key
 ```
 API‑ключ можно получить на themoviedb.org.
 
